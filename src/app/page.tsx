@@ -4,8 +4,7 @@ import {
   Activity, ArrowDownRight, ArrowRight, ArrowUpRight, Bell, BookOpen,
   CalendarDays, Check, ChevronDown, CircleHelp, Clock3, CreditCard,
   GraduationCap, LayoutDashboard, MessageCircle, MoreHorizontal, Plus,
-  Search, Settings2, ShieldCheck, Sparkles, Users, Wallet, ClipboardList,
-  FileText, UserPlus,
+  Search, Settings2, ShieldCheck, Users, Wallet, FileText, UserPlus,
 } from "lucide-react";
 import { dashboardStats, recentPayments, feeDues, upcomingEvents } from "@/lib/demo-data";
 import { formatCurrency } from "@/lib/utils";
